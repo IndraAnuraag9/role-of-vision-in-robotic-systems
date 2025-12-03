@@ -19,8 +19,8 @@ The goal is to understand how vision contributes to each manipulation subtask an
 ## Team Members
 
 - Duc M. Nguyen
-- Rohit Reddy Bheemireddy
 - Indra Anuraag Gade
+- Rohit Reddy Bheemireddy
 - Saad Abdul Ghani
 
 ## Papers I Reviewed
