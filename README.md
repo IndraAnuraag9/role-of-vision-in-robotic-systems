@@ -16,13 +16,6 @@ This survey reviews **10 research papers** exploring different components of the
 
 The goal is to understand how vision contributes to each manipulation subtask and to identify emerging trends in vision-driven robotic intelligence.
 
-## Team Members
-
-- Duc M. Nguyen
-- Indra Anuraag Gade
-- Rohit Reddy Bheemireddy
-- Saad Abdul Ghani
-
 ## Papers I Reviewed
 
 I contributed to the survey by analyzing three papers, positioned in the pipeline as follows:
@@ -38,6 +31,13 @@ Evaluations on a PR2 robot show robustness to clutter, occlusions, and lighting 
 This work tackles one-shot imitation learning using a single demonstration with no additional data collection.  
 The method combines trajectory transfer with unseen object pose estimation to align the robot’s execution with the demonstration.  
 Across 10 manipulation tasks, it achieves a **22% improvement over DOME**, with strong generalization to lighting and spatial variation.
+
+## Team Members
+
+- Duc M. Nguyen
+- Indra Anuraag Gade
+- Rohit Reddy Bheemireddy
+- Saad Abdul Ghani
 
 ### **Perception → Multi-View Object Pose Estimation**  
 **3. Efficient Multi-View Object Recognition and Full Pose Estimation**  
