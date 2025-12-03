@@ -5,7 +5,7 @@ The paper investigates how modern robotic systems leverage **computer vision** t
 
 ## Overview
 
-Robotics has rapidly expanded beyond structured factory environments, driven by advances in sensing—especially camera-based vision systems.  
+Robotics has rapidly expanded beyond structured factory environments, driven by advances in sensing, especially camera-based vision systems.  
 This survey reviews **10 research papers** exploring different components of the vision-manipulation pipeline:
 
 - **Planning and manipulation**  
